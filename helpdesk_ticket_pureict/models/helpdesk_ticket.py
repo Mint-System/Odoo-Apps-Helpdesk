@@ -8,9 +8,9 @@ class HelpdeskTicket(models.Model):
 
     change_category = fields.Selection(
         selection=[
-            ("software", "Software-Installation, Update oder Upgrade"),
-            ("hardware", "Hardware Austausch oder Anpassung"),
-            ("configuration", "Konfiguration Anpassung bestehender Einstellungen"),
+            ("software", "Software: Installation, Update oder Upgrade"),
+            ("hardware", "Hardware: Austausch oder Anpassung"),
+            ("configuration", "Konfiguration: Anpassung bestehender Einstellungen"),
             ("policy", "Policy: Anpassung von Richtlinien"),
             ("security", "Security: Sicherheitsmassnahmen"),
             ("migration", "Migration: System- oder Datenmigration"),
