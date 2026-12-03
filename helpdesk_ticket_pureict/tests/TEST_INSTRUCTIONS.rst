@@ -1,0 +1,4 @@
+- Open Helpdesk and open an arbitrary ticket.
+- The tab *Change Management* is shown after *Extra Info*.
+- Fill in the fields (Category, Reason, Risk, Impact, plans, Planned Execution) and save.
+- Reload the ticket and check that the values are kept.
