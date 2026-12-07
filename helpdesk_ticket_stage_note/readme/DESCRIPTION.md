@@ -1,0 +1,1 @@
+Prompt for a chatter text at specific stage changes.
